@@ -58,10 +58,6 @@ Lichen is a desktop app for directing coding agents, built for speed first. Ever
   <img src="screenshots/2.0/en/06-cambios.png" alt="See exactly what changed in each turn, without leaving the conversation" width="800">
 </p>
 
-<p align="center">
-  <img src="screenshots/2.0/en/05-costes.png" alt="Costs: what your sessions spend at API price and how much of your weekly limit is left" width="800">
-</p>
-
 ## Requirements
 
 - Windows 10 (1903 or later) or Windows 11, 64-bit.
